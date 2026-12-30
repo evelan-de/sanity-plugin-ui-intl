@@ -49,7 +49,7 @@ export const translate = <R extends ResourceKeys, N extends string>({
   const {t} = S.context.i18n
 
   return (key: R[typeof namespace], args?: Record<string, unknown>) =>
-    t(`${namespace}:${String(key)}`, args)
+    t(`${String(namespace)}:${String(key)}`, args ?? {})
 }
 
 /**

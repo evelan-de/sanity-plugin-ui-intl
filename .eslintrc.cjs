@@ -14,10 +14,10 @@ module.exports = {
   ],
   ignorePatterns: [
     "*.js",
-    ".eslintrc.js",
-    "commitlint.config.js",
+    ".eslintrc.cjs",
+    "commitlint.config.cjs",
     "dist",
-    "lint-staged.config.js",
+    "lint-staged.config.cjs",
     "package.config.ts"
   ],
   "rules": {
